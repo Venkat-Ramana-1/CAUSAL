@@ -21,5 +21,10 @@
    - Created `REQUIREMENTS.md`, `ARCHITECTURE.md`, `DEVELOPMENT_ROADMAP.md`, `MASTER_CHECKLIST.md`, `DECISIONS.md`, `APPROVALS.md`, `PROGRESS.md`, `KNOWN_ISSUES.md`.
 
 ### Current Status
-- **Phase 0:** Approved and pushed to `https://github.com/Venkat-Ramana-1/CAUSAL` (2026-12-10). Installed `Git.MinGit 2.56.1.2`, `GitHub CLI 2.106.1` (authenticated as `Venkat-Ramana-1`), and `Node.js v26.15.0`; initialized Git repository on `main`.
-- **Phase 1:** Ready to begin (Functional MVP).
+- **Phase 0:** Approved and pushed to `https://github.com/Venkat-Ramana-1/CAUSAL` (`94c38ac`).
+- **Phase 1 (Functional MVP):** Completed and verified (2026-12-10).
+  - Created isolated Python 3.14.6 backend `.venv` and built FastAPI + SQLite WAL core (`backend/app/core`), security pipeline (`redactor.py`, `path_jail.py`, `keys.py`), error classifier (`classifier.py`), incident fingerprinter (`fingerprinter.py`), live WebSocket stream (`/ws/live`), and deterministic Rule-Based RCA engine (`rule_based.py`).
+  - Built intentionally breakable Signature Demo app (`examples/demo_orders_app`) capturing real `sqlite3.OperationalError` tracebacks and spans.
+  - Built React 19 + TypeScript + Vite + Tailwind MVP dashboard (`frontend/`) with Overview, Projects, Live Monitor, Error Explorer, Root Cause Analysis, Settings, dark/light themes, and honest Phase 2–5 roadmap previews.
+  - Verified: `8/8 pytest` backend tests passed (`1.09s`), `2/2 vitest` frontend tests passed (`3.45s`), `tsc -b && vite build` passed (`4.78s`), and live `uvicorn` + `run_demo_scenario.py` end-to-end smoke check passed.
+- **Phase 2 (AI Intelligence):** Ready to begin upon owner go-ahead.

@@ -21,16 +21,16 @@
 - [x] Add initial `LICENSE` (MIT), `.gitignore`, and honest Phase 0 `README.md`
 
 ## Phase 1 — Functional MVP
-- [ ] Initialize Python virtual environment and pinned `requirements.txt`
-- [ ] Implement core configuration, SQLite WAL engine, and Alembic/schema setup
-- [ ] Implement security redactor, path traversal jail, and scoped ingestion keys
-- [ ] Implement Project Management REST API
-- [ ] Implement Telemetry Collector API + Event Processor + Incident Fingerprinting
-- [ ] Implement deterministic Rule-Based Root Cause Analysis engine
-- [ ] Build intentionally failing Signature Demo app (`examples/demo_orders_app`)
-- [ ] Scaffold React + Vite + TypeScript + Tailwind frontend (after Node.js install)
-- [ ] Implement MVP Dashboard views (Overview, Projects, Live Monitor, Error Explorer, RCA, Settings)
-- [ ] Write and pass `pytest` unit & integration tests proving real failure capture and RCA
+- [x] Initialize Python virtual environment and pinned `requirements.txt`
+- [x] Implement core configuration, SQLite WAL engine, and Alembic/schema setup
+- [x] Implement security redactor, path traversal jail, and scoped ingestion keys
+- [x] Implement Project Management REST API
+- [x] Implement Telemetry Collector API + Event Processor + Incident Fingerprinting
+- [x] Implement deterministic Rule-Based Root Cause Analysis engine
+- [x] Build intentionally failing Signature Demo app (`examples/demo_orders_app`)
+- [x] Scaffold React + Vite + TypeScript + Tailwind frontend (after Node.js install)
+- [x] Implement MVP Dashboard views (Overview, Projects, Live Monitor, Error Explorer, RCA, Settings)
+- [x] Write and pass `pytest` unit & integration tests proving real failure capture and RCA
 
 ## Phase 2 — AI Intelligence
 - [ ] Define `AIProvider` interface with automatic capability probing and fallback

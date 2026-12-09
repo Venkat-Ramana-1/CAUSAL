@@ -35,3 +35,11 @@
 
 8. **Trace Replay Scope Boundary**
    - **Constraint:** Arbitrary full-process deterministic memory/state time-travel debugging is impractical across async I/O without custom interpreter hooks. CAUSAL implements **trace-based execution replay** (spans + sanitized state snapshots) and documents this honestly.
+
+9. **Node.js v26 `localStorage` Test Warning & `npm audit` Dev Dependencies**
+   - **Symptom:** Running Vitest on Node `v26.15.0` logs `ExperimentalWarning: localStorage is not available because --localstorage-file was not provided`. Also `npm install` reported `esbuild` script notice and `1 moderate, 2 critical` advisories in dev dependencies.
+   - **Mitigation:** `App.tsx` defensively guards `window.localStorage` access so UI/tests never crash; dependency audit & upgrades tracked for Phase 6 hardening.
+
+10. **Local Proxy Bypass for Loopback Telemetry**
+    - **Symptom:** Corporate or sandboxed `HTTP_PROXY` environment variables intercept `127.0.0.1` traffic (`400 Direct IP access is not allowed`).
+    - **Mitigation:** `CausalTelemetryClient` disables `trust_env` when targeting `127.0.0.1` or `localhost`.

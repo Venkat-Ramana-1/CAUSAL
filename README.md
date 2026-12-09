@@ -4,7 +4,43 @@
 
 **Creator:** Pala Venkata Ramana  
 **License:** MIT  
-**Current Stage:** Phase 0 Complete (Architecture & Planning Baseline) — Phase 1 MVP Next
+**Current Stage:** Phase 1 Functional MVP Complete (Phase 2 AI Intelligence Next)
+
+---
+
+## Quick Start (Phase 1 MVP)
+
+### 1. Backend (FastAPI + SQLite WAL)
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8765
+```
+
+### 2. Frontend (React + Vite + TypeScript)
+```powershell
+cd frontend
+npm.cmd run dev
+```
+Open `http://localhost:5173`.
+
+### 3. Run the Signature Failing Demo Scenario
+With the backend running on `http://127.0.0.1:8765`:
+```powershell
+.\backend\.venv\Scripts\python.exe examples\demo_orders_app\run_demo_scenario.py
+```
+This registers `Demo Orders Service`, sends healthy spans, injects a real SQLite missing-table failure, groups repeated exceptions into an incident, and produces an evidence-backed rule-based Root Cause Report with verified source snippets.
+
+### 4. Run Automated Tests
+```powershell
+# Backend tests (8 passed)
+cd backend
+.\.venv\Scripts\pytest.exe -v
+
+# Frontend tests & build
+cd ..\frontend
+npm.cmd run test
+npm.cmd run build
+```
 
 ---
 
